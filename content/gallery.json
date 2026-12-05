@@ -5,7 +5,7 @@
       "title": "About Me",
       "year": "",
       "description": "",
-      "about_me", "painter. stripcore. metelkova",
+      "about_me": "painter. stripcore. metelkova",
       "contact_email": "artist@example.com",
       "portrait": {
         "src": "artist-portrait.svg",
