@@ -5,7 +5,7 @@
       "title": "About Me",
       "year": "",
       "description": "",
-      "artist_bio": "I'm a painter based in New York City, specializing in oil and acrylic landscapes, portraits, and abstract works. My art explores the intersection of nature, human emotion, and abstract expression.",
+      "about_me", "painter. stripcore. metelkova",
       "contact_email": "artist@example.com",
       "portrait": {
         "src": "artist-portrait.svg",
@@ -14,57 +14,17 @@
       "images": []
     },
     {
-      "id": "landscapes",
-      "title": "Landscapes",
-      "year": "2020-2024",
-      "description": "      Donec eget felis non libero tincidunt varius quis ultrices est. Phasellus lobortis accumsan rutrum. Donec at velit eu magna efficitur posuere. Suspendisse potenti. Cras pellentesque sit amet metus non laoreet. Aenean ut tempus ante, eget vehicula nisl. Sed mollis condimentum faucibus. Nunc cursus tortor orci, sit amet consequat mauris facilisis non. Quisque eros tortor, porttitor quis ornare in, consequat ultricies justo. Proin fringilla gravida pharetra. Proin ut nibh libero. Phasellus ut nisi porttitor, porta tortor non, consequat sapien. Sed ut erat id erat dignissim pellentesque quis eget lectus. Donec consectetur tincidunt eros, quis bibendum lectus vestibulum in. Aenean ligula metus, pharetra at tellus viverra, blandit maximus leo. Etiam rutrum pharetra sollicitudin.",
+      "id": "fam",
+      "title": "Family and Friends",
+      "year": "2026",
+      "description": "A collection or curation. Possibly a collage.",
       
       "images": [
         {
-          "src": "landscape-01.svg",
-          "alt": "Oil painting of a mountain landscape at sunset",
-          "caption": "Mountain Sunset, Oil on Canvas, 2004",
-          "description": "A serene landscape painting depicting mountains under a golden sunset sky."
-        },
-        {
-          "src": "landscape-02.svg",
-          "alt": "Watercolor painting of a coastal scene",
-          "caption": "Coastal Morning",
-          "description": "A watercolor painting of a peaceful coastal morning with gentle waves."
-        }
-      ]
-    },
-    {
-      "id": "portraits",
-      "title": "Portraits",
-      "year": "2018-2024",
-      "description": "Intimate portraits exploring human expression and emotion.",
-      "images": [
-        {
-          "src": "portrait-01.svg",
-          "alt": "Oil portrait of a woman with contemplative expression",
-          "caption": "Contemplation",
-          "description": "An oil portrait capturing a moment of quiet reflection."
-        },
-        {
-          "src": "portrait-02.svg",
-          "alt": "Charcoal sketch of an elderly man",
-          "caption": "The Elder",
-          "description": "A charcoal sketch exploring the textures of age and wisdom."
-        }
-      ]
-    },
-    {
-      "id": "abstract",
-      "title": "Abstract Works",
-      "year": "2019-2024",
-      "description": "Abstract compositions exploring color, form, and emotion.",
-      "images": [
-        {
-          "src": "abstract-01.svg",
-          "alt": "Abstract painting with bold colors and geometric shapes",
-          "caption": "Color Harmony",
-          "description": "An abstract composition using bold colors and geometric forms."
+          "src": "IMG",
+          "alt": "Terrah, Jana, Belmin and Dora",
+          "caption": "Terrah, Jana, Belmin and Dora",
+          "description": "Drinks with dogs at flat talking about gods"
         }
       ]
     }
